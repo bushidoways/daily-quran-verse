@@ -4,9 +4,7 @@
   "version": "0.1.0",
   "identifier": "id.my.ananglesmana.daily",
   "build": {
-    "frontendDist": "../dist",
-    "beforeDevCommand": "node -e \"require('fs').mkdirSync('dist',{recursive:true});require('fs').copyFileSync('index.html','dist/index.html')\"",
-    "beforeBuildCommand": "node -e \"require('fs').mkdirSync('dist',{recursive:true});require('fs').copyFileSync('index.html','dist/index.html')\""
+    "frontendDist": ["../index.html"]
   },
   "app": {
     "withGlobalTauri": true,
