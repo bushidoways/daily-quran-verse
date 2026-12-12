@@ -18,6 +18,8 @@
         "minHeight": 360,
         "resizable": true,
         "decorations": false,
+        "transparent": true,
+        "shadow": false,
         "center": true
       }
     ],
