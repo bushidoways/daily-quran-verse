@@ -180,7 +180,7 @@ body{min-height:100%;overflow-x:hidden;overflow-y:auto;font-family:'Inter',sans-
 <div class="pts" id="pts"></div>
 <div class="brand">One Day One Verse</div>
 
-<div class="overlay">
+<div class="overlay" data-tauri-drag-region>
   <div class="card">
 
     <div id="ldState">
@@ -247,10 +247,19 @@ function getRandomVerse(exclude){
 const BASE='https://api.alquran.cloud/v1',CACHE={};
 async function fetchVerse(n){
   if(CACHE[n])return CACHE[n];
-  const r=await fetch(`${BASE}/ayah/${n}/editions/quran-uthmani,en.sahih`);
-  const j=await r.json();
-  if(j.code!==200)throw new Error('API '+j.code);
-  CACHE[n]=j.data;return j.data;
+  try{
+    const r=await fetch(`${BASE}/ayah/${n}/editions/quran-uthmani,en.sahih`);
+    const j=await r.json();
+    if(j.code!==200)throw new Error('API '+j.code);
+    CACHE[n]=j.data;
+    localStorage.setItem('odov_last',JSON.stringify(j.data));
+    return j.data;
+  }catch(e){
+    // shortcut: offline shows the last verse fetched, not today's; bundle verse data if a true daily verse offline is needed
+    const last=localStorage.getItem('odov_last');
+    if(last)return JSON.parse(last);
+    throw e;
+  }
 }
 
 const $=id=>document.getElementById(id);
@@ -306,6 +315,9 @@ $('regenBtn').addEventListener('click',()=>loadVerse(getRandomVerse(current)));
 })();
 
 loadVerse();
+
+// desktop app only: Esc closes the frameless window
+if(window.__TAURI__)addEventListener('keydown',e=>{if(e.key==='Escape')window.__TAURI__.window.getCurrentWindow().close();});
 </script>
 </body>
 </html>
