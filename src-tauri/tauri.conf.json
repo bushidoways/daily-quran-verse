@@ -4,7 +4,9 @@
   "version": "0.1.0",
   "identifier": "id.my.ananglesmana.daily",
   "build": {
-    "frontendDist": ["../index.html"]
+    "frontendDist": [
+      "../index.html"
+    ]
   },
   "app": {
     "withGlobalTauri": true,
@@ -24,7 +26,17 @@
       }
     ],
     "security": {
-      "csp": null
+      "csp": {
+        "default-src": "'self'",
+        "script-src": "'self'",
+        "style-src": "'self' https://fonts.googleapis.com",
+        "font-src": "'self' https://fonts.gstatic.com",
+        "connect-src": "'self' ipc: http://ipc.localhost https://api.alquran.cloud",
+        "img-src": "'self' data:",
+        "object-src": "'none'",
+        "base-uri": "'none'",
+        "form-action": "'none'"
+      }
     }
   },
   "bundle": {

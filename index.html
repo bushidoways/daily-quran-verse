@@ -224,7 +224,7 @@ body{min-height:100%;overflow-x:hidden;overflow-y:auto;font-family:'Inter',sans-
 
     <div id="errState" class="hidden err">
       <p>Unable to load verse. Check your connection.</p>
-      <button class="rbtn" onclick="loadVerse()">Try Again</button>
+      <button class="rbtn" id="retryBtn" type="button">Try Again</button>
     </div>
 
   </div>
@@ -317,6 +317,7 @@ async function loadVerse(n){
 }
 
 $('regenBtn').addEventListener('click',()=>loadVerse(getRandomVerse(current)));
+$('retryBtn').addEventListener('click',()=>loadVerse());
 
 (function(){
   const c=$('pts'),f=document.createDocumentFragment();
