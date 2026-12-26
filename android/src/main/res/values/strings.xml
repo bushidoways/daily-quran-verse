@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">One Day One Verse</string>
+    <string name="small">Small</string>
+    <string name="medium">Medium</string>
+    <string name="large">Large</string>
+    <string name="description">One Quran verse a day</string>
+    <string name="fetching">Fetching your verse</string>
+    <string name="another">Another verse</string>
+    <string name="copy">Copy verse and translation</string>
+    <string name="copied">Copied</string>
+    <string name="loading">Loading…</string>
+    <string name="retrying">Not updated, will retry</string>
+    <string name="retrying_short">Not updated</string>
+    <string name="lock_service">Changes the verse when the screen locks</string>
+    <string name="language">Translation</string>
+    <string name="sample_arabic" translatable="false">وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ</string>
+    <string name="sample_translation">And your Lord is going to give you, and you will be satisfied.</string>
+    <string name="sample_source">Ad-Dhuhaa\n93:5</string>
+</resources>
