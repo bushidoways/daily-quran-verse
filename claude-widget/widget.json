@@ -1,0 +1,32 @@
+{
+  "harness": "2.0",
+  "platform": "android",
+  "name": "One Day One Verse",
+  "prompt": "possible gak dibikin widget android 17, One UI 9 (ayat Quran harian: teks Arab, terjemahan, nama surah, tanggal, tombol ganti ayat). pakai claude widget Change: gue mau tema nya sejalan dengan Widget ONE UI 9 atau Liquid Glass ala Iphone. Change: pastikan bergaya modern glass minimalis ala apple",
+  "look": {
+    "level": 1,
+    "style": "Clear sheet",
+    "manner": true,
+    "idea": "today's verse and its place in its surah",
+    "hero": "The Arabic verse, at 34 where it fits, else 28 or 20",
+    "archetype": "headline",
+    "palette": "1 calm blue-grey sheet of glass, deep navy ink, clear white round button, blue only on the thin lane",
+    "type": "default"
+  },
+  "hosts": [
+    "api.alquran.cloud"
+  ],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 1440
+    },
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 360
+    }
+  ]
+}

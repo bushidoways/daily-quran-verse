@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="small">Kecil</string>
+    <string name="medium">Sedang</string>
+    <string name="large">Besar</string>
+    <string name="description">Satu ayat Al-Qur\'an setiap hari</string>
+    <string name="fetching">Mengambil ayat</string>
+    <string name="another">Ayat lain</string>
+    <string name="copy">Salin ayat dan terjemahannya</string>
+    <string name="copied">Tersalin</string>
+    <string name="loading">Memuat…</string>
+    <string name="retrying">Belum diperbarui, akan dicoba lagi</string>
+    <string name="retrying_short">Tertunda</string>
+    <string name="lock_service">Mengganti ayat saat layar terkunci</string>
+    <string name="language">Bahasa terjemahan</string>
+    <string name="sample_translation">Sungguh, kelak (di akhirat nanti) Tuhanmu pasti memberikan karunia-Nya kepadamu sehingga engkau rida.</string>
+    <string name="sample_source">Ad-Duha\n93:5</string>
+</resources>

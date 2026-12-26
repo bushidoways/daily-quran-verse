@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/glass"
+    android:backgroundTint="@color/glass"
+    android:clipToOutline="true"
+    android:foreground="@drawable/glass_rim"
+    android:orientation="vertical"
+    android:paddingTop="14dp">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="18dp"
+        android:layout_weight="1">
+
+        <ListView
+            android:id="@+id/verse"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@null"
+            android:fadingEdgeLength="20dp"
+            android:listSelector="@android:color/transparent"
+            android:requiresFadingEdge="vertical"
+            android:scrollbars="none" />
+
+        <TextView
+            android:id="@+id/empty"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="@string/fetching"
+            android:textColor="@color/soft"
+            android:textSize="15sp" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="18dp"
+        android:paddingEnd="5dp"
+        android:paddingBottom="4dp">
+
+        <!-- Nama surah panjang mengecil sampai muat, tidak dipatahkan di tengah kata -->
+        <TextView
+            android:id="@+id/source"
+            android:layout_width="0dp"
+            android:layout_height="40sp"
+            android:layout_weight="1"
+            android:autoSizeMaxTextSize="14sp"
+            android:autoSizeMinTextSize="10dp"
+            android:autoSizeStepGranularity="0.5dp"
+            android:autoSizeTextType="uniform"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:includeFontPadding="false"
+            android:maxLines="2"
+            android:textColor="@color/soft"
+            android:textDirection="ltr" />
+
+        <!-- Baru muncul setelah ada ayat yang bisa disalin -->
+        <ImageButton
+            android:id="@+id/copy"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/glass_button"
+            android:contentDescription="@string/copy"
+            android:scaleType="center"
+            android:src="@drawable/ic_copy"
+            android:visibility="gone" />
+
+        <ImageButton
+            android:id="@+id/another"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/glass_button"
+            android:contentDescription="@string/another"
+            android:scaleType="center"
+            android:src="@drawable/ic_another" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Teks selalu putih di atas kaca gelap. Warna kacanya dihitung dari wallpaper di glassTint();
+     glass di sini cuma dipakai sebelum gambar pertama dan di pratinjau pemilih widget. -->
+<resources>
+    <color name="glass">#B8102A2A</color>
+    <color name="ink">#FFFFFF</color>
+    <color name="soft">#EBFFFFFF</color>
+    <color name="ripple">#33FFFFFF</color>
+</resources>
